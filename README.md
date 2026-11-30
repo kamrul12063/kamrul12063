@@ -1,35 +1,119 @@
+<div align="center">
+
 # Hi, I'm Kamrul Hasan 👋
 
-**Data Analyst · Power BI · Python Automation · SQL · RMG & Knitting**
+### Data Analyst · Power BI · Python Automation · IoT & AI for factories
 
-I turn factory data into clear reports and dashboards that help management decide faster.
+*I turn factory data into clear dashboards, and repetitive work into scripts.*
 
-- 🏭 5 years as a Data Analyst in the **RMG / knitting industry** in Bangladesh
-- 📊 Built **50+ Power BI dashboards**: OEE, OTIF, machine stops, process loss, needle use, capacity
-- 🐍 Automated daily planning reports with **Python**, saving **3+ hours of manual work every day**
-- 📡 Exploring **IoT (ESP32)** machine monitoring and **computer vision (YOLO)** for fabric defects
-- 💼 Open to **Data Analyst, MIS and Planning** roles
-- 🔗 [LinkedIn](https://www.linkedin.com/in/kamrul-hasan-a449b876/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kamrul%20Hasan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamrul-hasan-a449b876/)
+![Location](https://img.shields.io/badge/Dhaka-Bangladesh-006A4E?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Experience](https://img.shields.io/badge/Experience-5%20years-F2C811?style=for-the-badge)
+
+</div>
 
 ---
 
-### 📌 Projects
+## 🧑‍💻 About me
 
-| Project | What it shows | Stack |
-|---|---|---|
-| [**mis-reporting-automation**](https://github.com/kamrul12063/mis-reporting-automation) | Factory MIS → Excel reporting pipeline with tests and a demo mode | Python, pandas, requests, openpyxl, pytest |
-| [**manufacturing-kpi-analytics**](https://github.com/kamrul12063/manufacturing-kpi-analytics) | OEE, OTIF, stop Pareto and process loss: star schema, DAX measures, Python | Power BI, DAX, pandas, matplotlib |
-| [**gamezone-monitor**](https://github.com/kamrul12063/gamezone-monitor) | Finds unbilled console play time from ESP32 power sensors; live dashboard + alerts | ESP32, FastAPI, SQLite, Chart.js |
-| [**voice-booking-agent**](https://github.com/kamrul12063/voice-booking-agent) | Voice receptionist that books, finds and cancels appointments (Bangla/English) | LiveKit, Python, SQLite, pytest |
-| [**airfare-drop-alert**](https://github.com/kamrul12063/airfare-drop-alert) | Alerts when the exact flight you bought gets cheaper, counting the change fee | Python, SQLite, REST API, Telegram |
-| **fabric-defect-detection** *(coming soon)* | YOLO model to detect knitting defects on running machines | YOLOv8, OpenCV |
+- 🏭 **5 years** as a Data Analyst in the **RMG / knitting industry**
+- 📊 Built **50+ Power BI dashboards**: OEE, OTIF, machine stops, process loss, needle use, capacity
+- 🐍 Automated daily planning reports with **Python**, saving **3+ hours of manual work every day**
+- 📡 Building **IoT monitors (ESP32)** and **AI agents** that solve real business problems in Bangladesh
+- 💼 Open to **Data Analyst · MIS · Planning** roles
 
-### 🛠️ Skills
+## 🚀 Featured projects
 
-- **Analytics:** Power BI (DAX, Power Query) · Advanced Excel · SQL (MySQL)
-- **Programming:** Python (pandas, requests, pytest) · PHP / Laravel · Arduino C++
-- **Data & IoT:** ETL · REST APIs · FastAPI · ESP32 sensors
-- **AI:** Voice agents (LiveKit, tool calling) · Computer vision (YOLO)
-- **Domain:** Knitting & textile production · OEE · OTIF · Production planning · Process loss
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![KPI overview](https://raw.githubusercontent.com/kamrul12063/manufacturing-kpi-analytics/main/output/kpi_overview.png)
+### 🎮 [gamezone-monitor](https://github.com/kamrul12063/gamezone-monitor)
+Finds **unbilled console play time** in game zones from ESP32 power sensors, with a live dashboard and staff alerts.
+
+`ESP32` `FastAPI` `SQLite` `Chart.js`
+
+</td>
+<td width="50%" valign="top">
+
+### 📞 [voice-booking-agent](https://github.com/kamrul12063/voice-booking-agent)
+AI voice receptionist that **books, finds and cancels appointments** in Bangla or English. Rules are tested Python.
+
+`LiveKit` `LLM tools` `Python` `pytest`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 [manufacturing-kpi-analytics](https://github.com/kamrul12063/manufacturing-kpi-analytics)
+OEE, OTIF, stop Pareto and process loss for a knitting floor: star schema, **DAX measures** and Python.
+
+`Power BI` `DAX` `pandas` `matplotlib`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧾 [mis-reporting-automation](https://github.com/kamrul12063/mis-reporting-automation)
+Factory MIS → Excel planning reports in one command. Replaced **3+ hours/day** of copy-paste work.
+
+`Python` `pandas` `requests` `openpyxl`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ✈️ [airfare-drop-alert](https://github.com/kamrul12063/airfare-drop-alert)
+Alerts when the **exact flight you bought** gets cheaper, counting the change fee, so it only alerts on a real saving.
+
+`Python` `REST API` `SQLite` `Telegram`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧶 fabric-defect-detection *(coming soon)*
+YOLO model that spots knitting defects (holes, needle lines, lycra faults) on running machines.
+
+`YOLOv8` `OpenCV` `Computer vision`
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Tech stack
+
+**Analytics & BI**
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX%20%2F%20Power%20Query-555555?style=flat-square)
+
+**Programming**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP%20%2F%20Laravel-777BB4?style=flat-square&logo=php&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**IoT & AI**
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![LiveKit](https://img.shields.io/badge/LiveKit%20voice%20agents-1F1F1F?style=flat-square)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+**Domain:** knitting & textile production · OEE · OTIF · production planning · process loss
+
+## 📊 A taste of my work
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/kamrul12063/manufacturing-kpi-analytics/main/output/kpi_overview.png" width="85%" alt="Knitting floor KPI overview">
+<br><sub>Knitting floor KPIs: OEE by floor, OTIF by buyer, machine-stop Pareto, process loss (synthetic data)</sub>
+</div>
+
+---
+
+<div align="center">
+<sub>💬 Ask me about Power BI dashboards, factory KPIs or automating boring Excel work.</sub>
+</div>
