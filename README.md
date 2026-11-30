@@ -81,6 +81,18 @@ YOLO model that spots knitting defects (holes, needle lines, lycra faults) on ru
 </tr>
 </table>
 
+### 🧩 WordPress plugin backends
+
+Each product also ships as a **WordPress plugin** (admin dashboard + secure REST API), so a business can run it on its existing website:
+
+| Plugin | For | Highlights |
+|---|---|---|
+| [**gamezone-monitor-wp**](https://github.com/kamrul12063/gamezone-monitor-wp) | Game zone owners | Staff sessions page, owner-only loss report, ESP32 device key |
+| [**voice-booking-wp**](https://github.com/kamrul12063/voice-booking-wp) | Clinics, service centers | Appointments day view, services, opening hours, booking API for the AI agent |
+| [**airfare-drop-alert-wp**](https://github.com/kamrul12063/airfare-drop-alert-wp) | Travel agencies | Customers' tickets, price history chart, alert rules |
+
+`PHP` `WordPress REST API` `$wpdb` `Chart.js` · tested on WordPress 7.1 / PHP 8.3
+
 ## 🛠️ Tech stack
 
 **Analytics & BI**
@@ -94,6 +106,7 @@ YOLO model that spots knitting defects (holes, needle lines, lycra faults) on ru
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP%20%2F%20Laravel-777BB4?style=flat-square&logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress%20plugins-21759B?style=flat-square&logo=wordpress&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 **IoT & AI**
