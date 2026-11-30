@@ -24,9 +24,9 @@ I turn factory data into clear reports and dashboards that help management decid
 
 ### 🛠️ Skills
 
-**Analytics:** Power BI (DAX, Power Query) · Advanced Excel · SQL (MySQL)
-**Programming:** Python (pandas, requests, pytest) · PHP / Laravel · Arduino C++
-**Data & IoT:** ETL · REST APIs · ESP32 sensors
-**Domain:** Knitting & textile production · OEE · OTIF · Production planning · Process loss
+- **Analytics:** Power BI (DAX, Power Query) · Advanced Excel · SQL (MySQL)
+- **Programming:** Python (pandas, requests, pytest) · PHP / Laravel · Arduino C++
+- **Data & IoT:** ETL · REST APIs · ESP32 sensors
+- **Domain:** Knitting & textile production · OEE · OTIF · Production planning · Process loss
 
 ![KPI overview](https://raw.githubusercontent.com/kamrul12063/manufacturing-kpi-analytics/main/output/kpi_overview.png)
