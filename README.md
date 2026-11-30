@@ -72,14 +72,16 @@ Alerts when the **exact flight you bought** gets cheaper, counting the change fe
 </td>
 <td width="50%" valign="top">
 
-### 🧶 fabric-defect-detection *(coming soon)*
-YOLO model that spots knitting defects (holes, needle lines, lycra faults) on running machines.
+### 🧶 [stitch-length-predictor](https://github.com/kamrul12063/stitch-length-predictor)
+ML that suggests the **stitch length for a new knitting order**. On 64,565 real records it is **24–32% more accurate** than the Excel lookup planners use today.
 
-`YOLOv8` `OpenCV` `Computer vision`
+`scikit-learn` `gradient boosting` `pandas` `textile domain`
 
 </td>
 </tr>
 </table>
+
+*Coming soon: **fabric-defect-detection**, a YOLO model that spots knitting defects (holes, needle lines, lycra faults) on running machines.*
 
 ### 🧩 WordPress plugin backends
 
@@ -113,6 +115,7 @@ Each product also ships as a **WordPress plugin** (admin dashboard + secure REST
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
 ![LiveKit](https://img.shields.io/badge/LiveKit%20voice%20agents-1F1F1F?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
