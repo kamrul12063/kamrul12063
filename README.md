@@ -26,6 +26,16 @@
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🧅 [onion-store-iot](https://github.com/kamrul12063/onion-store-iot)
+ESP32 controllers keep onions in **sealed nitrogen chambers at 4 °C**: cooling, nitrogen purge, air flow and an energy meter for each machine. A WordPress dashboard shows every chamber live, the kWh of each compressor and generator run, and the **profit of every batch**. Real test: 14 t stored March → December 2023, **5 % weight loss, 663,400 Tk net profit**.
+
+`ESP32` `C++` `WordPress plugin` `REST API` `Chart.js` `Python simulator`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🧶 [stitch-length-predictor](https://github.com/kamrul12063/stitch-length-predictor)
