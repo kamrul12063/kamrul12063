@@ -133,6 +133,7 @@ OEE, OTIF, stop Pareto and process loss for a knitting floor: star schema, **DAX
 ## 📌 Working on now
 
 - 🧶 **[fabric-defect-detection](https://github.com/kamrul12063/fabric-defect-detection)**: YOLO models that spot fabric folds and knitting defects (holes, needle lines, lycra faults) on running machines
+- 📊 **[textile-process-loss-ml](https://github.com/kamrul12063/textile-process-loss-ml)**: process loss policy as code, booking audit (over/under-booked kg) and LightGBM models · [Colab notebook](https://colab.research.google.com/github/kamrul12063/textile-process-loss-ml/blob/main/notebooks/process_loss_ml.ipynb)
 - 🗃️ Deeper SQL: window functions and query performance
 
 ---
